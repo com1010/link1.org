@@ -34,7 +34,7 @@
       </nav>
 
       <div class="nav-actions">
-        <a class="nav-login" href="errands.html">Log in</a>
+        <div class="auth-slot" data-auth-slot></div>
         <a class="btn btn-teal btn-sm" href="post.html">Post an errand</a>
       </div>
 
@@ -49,9 +49,10 @@
           <a href="#how-it-works">How it works</a>
           <a href="#categories">Categories</a>
           <a href="#tokens">Link Tokens</a>
-          <a href="#cities">Cities</a>
-          <a class="btn btn-teal" href="post.html">Post an errand</a>
-        </nav>
+        <a href="#cities">Cities</a>
+        <div class="auth-slot auth-slot-mobile" data-auth-slot></div>
+        <a class="btn btn-teal" href="post.html">Post an errand</a>
+      </nav>
       </details>
     </div>
   </header>
@@ -370,5 +371,6 @@
   </footer>
 
   <script src="common.js"></script>
+  <script src="auth.js"></script>
 </body>
 </html>
