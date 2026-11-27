@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Post an errand - Link1.org</title>
+  <meta name="description" content="Post an errand on Link1.org and let trusted local runners help. Pay with cash, Link Tokens, or offer mutual help for FREE.">
+  <meta name="theme-color" content="#1d4ed8">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="Link1.org home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M9.2 14.8a3.6 3.6 0 0 1 0-5.1l2-2a3.6 3.6 0 0 1 5.1 5.1l-1 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M14.8 9.2a3.6 3.6 0 0 1 0 5.1l-2 2a3.6 3.6 0 0 1-5.1-5.1l1-1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="m14.5 6.5 2.2 2.2" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">Link<span>1</span>.org<span class="brand-tag">Post it. Link it. Done.</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="errands.html">Find errands</a>
+        <a href="index.html#how-it-works">How it works</a>
+        <a href="index.html#categories">Categories</a>
+        <a href="index.html#tokens">Link Tokens</a>
+        <a href="index.html#cities">Cities</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="nav-login" href="errands.html">Log in</a>
+        <a class="btn btn-teal btn-sm" href="post.html">Post an errand</a>
+      </div>
+
+      <details class="mobile-menu">
+        <summary aria-label="Open menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </summary>
+        <nav aria-label="Mobile">
+          <a href="errands.html">Find errands</a>
+          <a href="index.html#how-it-works">How it works</a>
+          <a href="index.html#categories">Categories</a>
+          <a href="index.html#tokens">Link Tokens</a>
+          <a href="index.html#cities">Cities</a>
+          <a class="btn btn-teal" href="post.html">Post an errand</a>
+        </nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="content">
+    <div class="post-wrap">
+      <div class="post-intro">
+        <h1>Post an errand</h1>
+        <p>Tell local runners what you need. Choose cash, Link Tokens, or mutual help for FREE.</p>
+      </div>
+
+      <form class="post-card" id="postForm">
+        <h2>Errand details</h2>
+        <p>Post it. Link it. Done.</p>
+
+        <div class="form-grid">
+          <div class="field">
+            <label for="title">What do you need done?</label>
+            <input id="title" name="title" type="text" maxlength="100" required placeholder="e.g. Pick up a parcel from the locker">
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="category">Category</label>
+              <select id="category" name="category" required>
+                <option value="">Choose a category</option>
+                <option>Groceries</option>
+                <option>Pickup &amp; Delivery</option>
+                <option>Home Help</option>
+                <option>Moving Help</option>
+                <option>Office Errands</option>
+                <option>Pet Care</option>
+                <option>Pharmacy Runs</option>
+                <option>Waiting in Line</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="city">City or area</label>
+              <select id="city" name="city" required>
+                <option value="">Choose a city</option>
+                <option>Hong Kong</option>
+                <option>Macau</option>
+                <option>Shenzhen</option>
+                <option>Guangzhou</option>
+                <option>Zhuhai</option>
+                <option>Hangzhou</option>
+                <option>XiAn</option>
+                <option>Beijing</option>
+                <option>Shanghai</option>
+                <option>Hanoi Vietnam</option>
+                <option>HCMC Vietnam</option>
+                <option>Bangkok Thailand</option>
+                <option>KL Malaysia</option>
+                <option>Singapore</option>
+                <option>Dubai UAE</option>
+                <option>USA</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="desc">Description</label>
+            <textarea id="desc" name="desc" required maxlength="500" placeholder="Add pickup details, timing, and anything a runner should know."></textarea>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="due">When is it needed?</label>
+              <select id="due" name="due">
+                <option value="today">Today</option>
+                <option value="week" selected>This week</option>
+                <option value="later">Flexible</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="contact">Contact or note</label>
+              <input id="contact" name="contact" type="text" maxlength="120" placeholder="How should a runner reach you?">
+            </div>
+          </div>
+        </div>
+
+        <div class="form-divider"></div>
+
+        <h2>Reward</h2>
+        <p>Help each other for FREE or for Tokens of Appreciation.</p>
+
+        <div class="field">
+          <label>Reward type</label>
+          <div class="radio-row">
+            <label class="radio-pill"><input type="radio" name="rewardType" value="cash" checked> Cash</label>
+            <label class="radio-pill"><input type="radio" name="rewardType" value="tokens"> Link Tokens</label>
+            <label class="radio-pill"><input type="radio" name="rewardType" value="free"> FREE + tokens</label>
+          </div>
+        </div>
+
+        <div class="field" style="margin-top:16px;">
+          <label for="rewardValue">Amount (cash amount or number of Link Tokens)</label>
+          <input id="rewardValue" name="rewardValue" type="number" min="0" step="1" value="20" required>
+        </div>
+
+        <p class="form-note">This demo stores your post in this browser only. No server or payment is involved.</p>
+
+        <div class="form-divider"></div>
+        <button class="btn btn-teal btn-lg btn-block" type="submit">Post an errand</button>
+        <p class="form-note" style="text-align:center;"><a class="section-link" href="errands.html">Browse errands instead</a></p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M9.2 14.8a3.6 3.6 0 0 1 0-5.1l2-2a3.6 3.6 0 0 1 5.1 5.1l-1 1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M14.8 9.2a3.6 3.6 0 0 1 0 5.1l-2 2a3.6 3.6 0 0 1-5.1-5.1l1-1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="m14.5 6.5 2.2 2.2" stroke="#dc2626" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand-name">Link<span>1</span>.org<span class="brand-tag">Post it. Link it. Done.</span></span>
+        </a>
+        <p>Help each other for FREE or for Tokens of Appreciation. Post an errand, find errands to run, and earn Link Tokens with locals you can trust.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="errands.html">Find errands</a></li>
+          <li><a href="post.html">Post an errand</a></li>
+          <li><a href="index.html#categories">Categories</a></li>
+          <li><a href="index.html#tokens">Link Tokens</a></li>
+          <li><a href="index.html#how-it-works">How it works</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Cities</h3>
+        <ul>
+          <li><a href="errands.html?city=Hong%20Kong">Hong Kong</a></li>
+          <li><a href="errands.html?city=Macau">Macau</a></li>
+          <li><a href="errands.html?city=Shenzhen">Shenzhen</a></li>
+          <li><a href="errands.html?city=Guangzhou">Guangzhou</a></li>
+          <li><a href="errands.html?city=Zhuhai">Zhuhai</a></li>
+          <li><a href="errands.html?city=Hangzhou">Hangzhou</a></li>
+          <li><a href="errands.html?city=XiAn">XiAn</a></li>
+          <li><a href="errands.html?city=Beijing">Beijing</a></li>
+          <li><a href="errands.html?city=Shanghai">Shanghai</a></li>
+          <li><a href="errands.html?city=Hanoi%20Vietnam">Hanoi Vietnam</a></li>
+          <li><a href="errands.html?city=HCMC%20Vietnam">HCMC Vietnam</a></li>
+          <li><a href="errands.html?city=Bangkok%20Thailand">Bangkok Thailand</a></li>
+          <li><a href="errands.html?city=KL%20Malaysia">KL Malaysia</a></li>
+          <li><a href="errands.html?city=Singapore">Singapore</a></li>
+          <li><a href="errands.html?city=Dubai%20UAE">Dubai UAE</a></li>
+          <li><a href="errands.html?city=USA">USA</a></li>
+          <li><a href="index.html#cities">All cities</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Community</h3>
+        <ul>
+          <li><a href="index.html#tokens">Mutual help</a></li>
+          <li><a href="index.html#tokens">Earn Link Tokens</a></li>
+          <li><a href="post.html">Become a runner</a></li>
+          <li><a href="errands.html">Browse errands</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>Copyright 2026 Link1.org. All rights reserved.</span>
+      <span>Post it. Link it. Done.</span>
+    </div>
+  </footer>
+
+  <script src="common.js"></script>
+  <script src="post.js"></script>
+</body>
+</html>
