@@ -13,7 +13,7 @@
      4. Paste the generated Client ID below, then save and push to GitHub.
      The same Client ID is used on all three pages.
      ====================================================================== */
-  var GOOGLE_CLIENT_ID = '';
+  var GOOGLE_CLIENT_ID = '599376616786-ap93078l4drf2kp6sfou7i9gh7fjv8pi.apps.googleusercontent.com';
 
   var SESSION_KEY = 'link1_user';
   var AUTH_EVENT = 'link1:auth';
